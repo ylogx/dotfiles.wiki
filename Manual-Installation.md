@@ -1,6 +1,10 @@
-Add all files in ./home/ folder to your local home directory (~/).  
+## Steps
 
-### Tools/Configurations provided
+1. Clone the repo `git clone --recursive https://github.com/shubhamchaudhary/dotfiles.git`
+2. Add all files in `./home/` folder to your local home directory (`~/`).
+3. Use script: `./run_ansible.sh` for automated setup or follow the next section for manual setup.
+
+## Tools/Configurations provided
 Look at individual instructions to only use parts of this.
 
 To setup everything just run `./install.py`
