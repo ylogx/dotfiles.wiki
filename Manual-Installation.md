@@ -1,6 +1,6 @@
 ## Steps
 
-1. Clone the repo `git clone --recursive https://github.com/shubhamchaudhary/dotfiles.git`
+1. Clone the repo `git clone --recursive https://github.com/ylogx/dotfiles.git`
 2. Add all files in `./home/` folder to your local home directory (`~/`).
 3. Use script: `./run_ansible.sh` for automated setup or follow the next section for manual setup.
 
@@ -52,5 +52,5 @@ git clone https://github.com/powerline/fonts.git /tmp/fonts && cd /tmp/fonts && 
 #### Homesick
 ```sh
 git clone git://github.com/andsens/homeshick.git $HOME/.homesick/repos/homeshick
-$HOME/.homesick/repos/homeshick/bin/homeshick clone https://github.com/shubhamchaudhary/dotfiles.git
+$HOME/.homesick/repos/homeshick/bin/homeshick clone https://github.com/ylogx/dotfiles.git
 ```
